@@ -75,9 +75,15 @@ body {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-main);
   width: 90%;
-  max-width: 850px; /* Expanded for the Table/Detail views */
+  max-width: 850px; 
   margin: 120px auto 50px auto;
   min-height: 400px;
+  box-sizing: border-box;
+}
+
+/* Specific size for Login/Signup so they aren't too wide */
+.auth-width {
+  max-width: 450px !important;
 }
 
 .portal-title {
@@ -126,6 +132,13 @@ input, select, textarea {
   border-radius: var(--radius-md);
   background-color: var(--bg-light);
   box-sizing: border-box;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 2px rgba(118, 75, 162, 0.1);
 }
 
 /* --- 6. Admin Dashboard (Table View) --- */
@@ -286,4 +299,71 @@ input, select, textarea {
   .main-wrapper { width: 95%; padding: 20px; }
   .admin-actions-bar { flex-direction: column; }
   .info-grid { grid-template-columns: 1fr; }
+  .hero-title-large { font-size: 2.2rem; }
+}
+
+/* --- 12. NEW: Home, Login & Signup Styling --- */
+.home-container {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.hero-title-large {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: var(--text-dark);
+  line-height: 1.1;
+}
+
+.hero-title-large span {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: var(--text-gray);
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+}
+
+.auth-form-container {
+  width: 100%;
+  text-align: left;
+}
+
+.input-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  color: var(--text-dark);
+}
+
+.auth-submit-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  font-size: 1rem;
+}
+
+.auth-footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: var(--text-gray);
+  text-align: center;
+}
+
+.auth-link {
+  color: var(--primary-purple);
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
 }

@@ -1,5 +1,6 @@
 import React from 'react';
 import axios from 'axios';
+import './ApplicationView.css'; // Ensure you import the new CSS
 
 // Receive the student data and the back function from App.js
 const ApplicationView = ({ student, onBack }) => {
