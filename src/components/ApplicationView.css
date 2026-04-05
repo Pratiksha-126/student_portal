@@ -1,0 +1,145 @@
+/* --- ApplicationView.css --- */
+
+.view-card {
+    text-align: left;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.view-header {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.back-arrow-btn {
+    background: none !important;
+    border: none;
+    color: #764ba2;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    width: fit-content !important;
+    font-size: 0.9rem;
+}
+
+.back-arrow-btn:hover {
+    text-decoration: underline;
+    transform: translateX(-3px);
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #edf2f7;
+    margin: 20px 0;
+}
+
+/* --- Info Grid --- */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-item label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #a0aec0;
+    letter-spacing: 0.5px;
+}
+
+.info-item span {
+    font-size: 1.05rem;
+    color: #2d3748;
+    font-weight: 500;
+}
+
+/* --- Reason Section --- */
+.reason-section h3 {
+    font-size: 1rem;
+    color: #4a5568;
+    margin-bottom: 12px;
+}
+
+.reason-box {
+    background: #f7fafc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    line-height: 1.6;
+    color: #4a5568;
+    min-height: 100px;
+}
+
+/* --- Admin Action Bar --- */
+.admin-actions-bar {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 2px solid #edf2f7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.status-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-approve {
+    background: #10b981 !important; /* Green */
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-reject {
+    background: #f59e0b !important; /* Orange/Yellow */
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-delete {
+    background: #fff !important;
+    color: #e53e3e !important;
+    border: 1px solid #feb2b2 !important;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background: #fff5f5 !important;
+    border-color: #e53e3e !important;
+}
+
+/* --- Status Pills (Consistency with Dashboard) --- */
+.status-pill {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    width: fit-content;
+}
+
+.status-pill.pending { background: #fffbeb; color: #b45309; }
+.status-pill.approved { background: #f0fdf4; color: #15803d; }
+.status-pill.rejected { background: #fef2f2; color: #b91c1c; }
